@@ -1,0 +1,6 @@
+bs4
+playwright
+pydantic
+pymongo
+pydantic_settings
+pyperclip
