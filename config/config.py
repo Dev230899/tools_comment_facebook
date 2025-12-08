@@ -5,7 +5,7 @@ class Settings(BaseSettings):
     # mongo
     # mongo connection
     DB_DATA_LAKE: str = (
-        "mongodb+srv://dev-crawler:2OPKYWjHWtZWGR@rscrawl.mdb.crawl.tmtco.org/crawlerDL?authMechanism=SCRAM-SHA-256&authSource=crawlerDL&ssl=false"
+        ""
     )
     MONGO_DB: str = "crawlerDL"
 
